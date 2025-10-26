@@ -1,0 +1,16 @@
+[project]
+name = "lista-black-natura"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "flask>=3.1.2",
+    "lxml>=6.0.2",
+    "pandas>=2.3.3",
+    "pdfkit>=1.0.0",
+    "selenium>=4.37.0",
+    "weasyprint>=66.0",
+    "webdriver-manager>=4.0.2",
+]
